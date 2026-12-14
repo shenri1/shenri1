@@ -46,5 +46,5 @@ Tools:      Git, Azure DevOps, Jenkins
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,d,ts,go,java,python,bash,azure,git,jenkins,docker,linux,bsd" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,ts,go,java,python,bash,azure,git,jenkins,docker,linux,bsd" />
 </p>
