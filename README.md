@@ -10,13 +10,13 @@ shenri@github
 -------------
 Name:       Silas Cerqueira
 Languages:  br, en
-Studying:   Computer Engineering
-Experience: Data Analysis & Engineering
-            Fullstack, AI
-Hobbies:    Movies, Music, Books
-OS:         Fedora / Windows
-Shell:      Bash / Zsh / PowerShell
-Langs:      Java, Python, C, Rust, JS, SQL
+Experience: Data (anything), Engineering Fullstack,
+            Spec-driven development (xD)  
+Hobbies:    Movies, Music, Games, Books
+OS:         Linux Fedora / Windows
+Shell:      Bash / Zsh / Fish / PowerShell
+Langs:      Java, Python, C/C++, D,
+            Rust, JS/TS, SQL, Go
 Tools:      Git, Azure DevOps, Jenkins
             Power BI
 <img src="./assets/Images/Pallete.png" width="280">
@@ -46,5 +46,5 @@ Tools:      Git, Azure DevOps, Jenkins
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,ts,java,python,git,docker,linux" />
+  <img src="https://skillicons.dev/icons?i=c,d,ts,go,java,python,bash,azure,git,jenkins,docker,linux,bsd" />
 </p>
